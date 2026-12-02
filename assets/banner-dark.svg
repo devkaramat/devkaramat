@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Karamat Subhani, senior Flutter developer">
+  <rect width="1200" height="320" rx="22" fill="#111111"/>
+  <text x="64" y="86" font-family="Menlo, Consolas, monospace" font-size="20" fill="#8A8F98">Karamat Subhani · Senior Flutter Developer · Lahore, Pakistan</text>
+  <text x="64" y="172" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="68" fill="#EEEBE4">Your own Flutter developer,</text>
+  <text x="64" y="246" font-family="Helvetica, Arial, sans-serif" font-weight="700" font-size="68" fill="#5BCFF2">monthly.</text>
+  <rect x="64" y="262" width="250" height="5" rx="2.5" fill="#5BCFF2"/>
+</svg>

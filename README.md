@@ -1,195 +1,82 @@
-# 👋 Hello, I’m Karamat Subhani
+<a href="https://karamat-subhani.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+    <img alt="Karamat Subhani, senior Flutter developer. Your own Flutter developer, monthly." src="assets/banner-light.svg" width="100%">
+  </picture>
+</a>
 
-I’m a **Senior Mobile App Developer** and **Flutter Expert** with over **8 years** of hands‑on experience designing, building, and delivering **high‑performance cross‑platform mobile applications** for iOS and Android. With a track record of **130+ successful projects**, I specialize in leveraging **Flutter**, **Dart**, **Firebase**, and modern state management patterns (BLoC, Riverpod,Provider,Getx) to craft **scalable**, **maintainable**, and **user‑friendly** apps that drive real business value.
+<p>
+  <a href="https://karamat-subhani.vercel.app"><b>Portfolio</b></a> ·
+  <a href="https://karamat-subhani.vercel.app/Karamat_Subhani_CV.pdf">CV</a> ·
+  <a href="https://wa.me/923181563461">WhatsApp</a> ·
+  <a href="mailto:karamatpkid@gmail.com">karamatpkid@gmail.com</a>
+</p>
 
----
+I am a senior Flutter developer in Lahore, Pakistan. Seven years of mobile work on Android and iOS, from a coaching platform for athletes and coaches to a five-app restaurant system. I join teams in the UAE, Saudi Arabia and Qatar as a dedicated monthly developer, in their working hours and on their tools.
 
-##  Why Choose Me as Your Flutter & Mobile App Developer?
+### Live on Google Play
 
-1. **Proven Expertise**  
-   - 8+ years in **mobile app development** (iOS, Android, cross‑platform).  
-   - Delivered 130+ apps spanning **e‑commerce**, **fintech**, **IoT**, **healthcare**, **education**, **logistics**, and **attendance tracking**.  
-   - Deep knowledge of **Flutter SDK**, **Dart**, **Java**, **Kotlin**, and **Swift**.
+<table>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.quranoffline.mushaf"><img src="assets/apps/com.quranoffline.mushaf.webp" width="64" alt=""><br><sub><b>Quran Sanctuary</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.imageresizer.compress"><img src="assets/apps/com.imageresizer.compress.webp" width="64" alt=""><br><sub><b>Photo Compressor</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.removebg.ai"><img src="assets/apps/com.removebg.ai.webp" width="64" alt=""><br><sub><b>Product Photo Studio</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.gifmakerstudio.gifeditor"><img src="assets/apps/com.gifmakerstudio.gifeditor.webp" width="64" alt=""><br><sub><b>GIF Maker</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.pdf.editor.reader.tools"><img src="assets/apps/com.pdf.editor.reader.tools.webp" width="64" alt=""><br><sub><b>PDF Workbench</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.virelo.media"><img src="assets/apps/com.virelo.media.webp" width="64" alt=""><br><sub><b>Video Compressor</b></sub></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.metaclean.photocleaner"><img src="assets/apps/com.metaclean.photocleaner.webp" width="64" alt=""><br><sub><b>MetaClean</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.carryso.heic_converter_pro"><img src="assets/apps/com.carryso.heic_converter_pro.webp" width="64" alt=""><br><sub><b>HEIC Converter Pro</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.carryso.cropflow"><img src="assets/apps/com.carryso.cropflow.webp" width="64" alt=""><br><sub><b>CropFlow</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.longscreenshot.stitch.merge"><img src="assets/apps/com.longscreenshot.stitch.merge.webp" width="64" alt=""><br><sub><b>Long Screenshot</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.smartpos.billing"><img src="assets/apps/com.smartpos.billing.webp" width="64" alt=""><br><sub><b>Offline POS</b></sub></a>
+    </td>
+    <td align="center" width="16%">
+      <a href="https://play.google.com/store/apps/details?id=com.cashbook.dailyledger"><img src="assets/apps/com.cashbook.dailyledger.webp" width="64" alt=""><br><sub><b>CashBook</b></sub></a>
+    </td>
+  </tr>
+</table>
 
-2. **End‑to‑End Solutions**  
-   - **Custom UI/UX Design**: Pixel‑perfect interfaces following **Material Design** and **Cupertino** guidelines.  
-   - **Architecture & Code Quality**: Clean Architecture, SOLID principles, modular codebase, no code generation—models and business logic written manually for clarity and control.  
-   - **Backend Integration**: RESTful APIs, **Firebase** (Auth, Firestore, Realtime Database, Cloud Messaging), **Node.js**, **Laravel**, **Supabase**, **AWS Lambda**, **Google Cloud**.
+### Case studies
 
-3. **Advanced Features & Integrations**  
-   - **Real‑time functionalities**: GPS tracking, chat/messaging, auctions, ride‑sharing, IoT device provisioning (ESP32).  
-   - **Multimedia & AI**: Screen recording, video/voice calls, PDF generation, image processing, offline OCR.  
-   - **Monetization**: In‑App Purchases (IAP) on iOS/Android, Stripe & payment gateway integration, subscription models.  
-   - **Notifications & Analytics**: Push notifications (FCM), Crashlytics crash reporting, Google Analytics, Mixpanel.
+- **PFormX**, sole Flutter engineer and mobile team lead. A coaching platform where athletes find and hire coaches, with training, meal plans, check-ins, signed forms, bookings and chat.
+- **Kakimbo**, sole developer. A customer app plus admin, cashier, kitchen and rider apps, live across all five through Firestore.
+- **Barakat**, an Arabic (RTL) classifieds marketplace with in-app chat and a Flutter admin panel.
 
-4. **Performance & Quality**  
-   - **Performance Optimization**: Profiling, eliminating memory leaks, reducing startup time by 30%, smooth 60fps animations.  
-   - **Robust Testing**: Unit tests (JUnit), widget/UI tests (Espresso, Flutter Driver), integration tests—ensuring reliability across devices.  
-   - **Bug Fixing & Stability**: Root‑cause analysis of crash reports, reduced crash rates by 25%, improved user retention.
+More on the [portfolio](https://karamat-subhani.vercel.app).
 
-5. **Collaborative & Transparent**  
-   - **Agile Workflows**: Scrum/Kanban, JIRA/Trello management, daily stand‑ups, regular demos.  
-   - **Version Control & CI/CD**: Git/GitHub/GitLab, automated pipelines with GitHub Actions, Bitrise, or Codemagic.  
-   - **Clear Communication**: English/Urdu fluency, detailed documentation, onboarding guides, post‑launch support.
+### Open source
 
----
+| Debug faster | Reference apps |
+| --- | --- |
+| [bug_bubble](https://github.com/devkaramat/bug_bubble) | [CleanIt](https://github.com/devkaramat/cleaningservice) |
 
-## 💡 Core Competencies
+### Stack
 
-- **Flutter Developer**  
-- **Cross‑Platform Mobile Development**  
-- **iOS & Android App Development**  
-- **Dart Programming**  
-- **Firebase Integration**  
-- **RESTful API & Backend Connectivity**  
-- **BLoC,Provider,Getx & Riverpod State Management**  
-- **Clean Architecture**  
-- **Material Design & Cupertino UI/UX**  
-- **Performance Optimization**  
-- **Unit & Integration Testing**  
-- **In‑App Purchases (IAP)**  
-- **Stripe & Payment Gateways**  
-- **Push Notifications (FCM)**  
-- **Real‑Time Features**  
-- **Offline Functionality & OCR**  
-- **IoT & Device Provisioning (ESP32)**  
-- **AI & Machine Learning Integrations**  
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,java,firebase,androidstudio,git" alt="Flutter, Dart, Kotlin, Java, Firebase, Android Studio, Git">
 
----
+Flutter · Dart · BLoC · GetX · Riverpod · Clean Architecture · Firebase · REST APIs · offline-first · Google Maps · Play Console and App Store releases.
 
-## 🛠️ Technical Stack & Tools
-
-| Layer                 | Technologies & Tools                                                                 |
-|-----------------------|---------------------------------------------------------------------------------------|
-| **Frontend**          | Flutter, Dart, SwiftUI, Jetpack Compose                                              |
-| **Backend**           | Firebase (Auth, Firestore, RTDB), Node.js, Laravel, Supabase, AWS Lambda, Cloud Functions |
-| **State Management**  | BLoC, Riverpod, Provider, GetX                                                        |
-| **Local Storage**     | Hive, SQLite, SharedPreferences                                                      |
-| **APIs & Networking** | RESTful APIs (Retrofit, Dio), GraphQL                                                  |
-| **Multimedia**        | Video Player, Agora/Zoom SDK, Camera & Image Picker, OCR (Tesseract)                  |
-| **Payments**          | Stripe, In‑App Purchases (StoreKit & Billing Library), Razorpay                       |
-| **CI/CD & DevOps**    | GitHub Actions, Bitrise, Codemagic, Fastlane                                          |
-| **Testing**           | JUnit, Espresso, Flutter Driver, Mockito, Mocktail                                    |
-| **Analytics**         | Firebase Analytics, Google Analytics, Mixpanel                                        |
-| **Collaboration**     | Git/GitHub, GitLab, JIRA, Trello, Slack, Zoom                                         |
-
----
-
-## 📈 My Development Process
-
-1. **Discovery & Planning**  
-   - Understand project vision, user personas, and business goals.  
-   - Define **MVP** features, technical requirements, and timeline.
-
-2. **Design & Prototyping**  
-   - Collaborate with UI/UX designers to convert Figma/Sketch into interactive prototypes.  
-   - Validate UX flows and ensure accessibility (large fonts, high‑contrast modes).
-
-3. **Architecture & Setup**  
-   - Establish project structure following **Clean Architecture**.  
-   - Configure CI/CD pipelines, code linting, and pre‑commit hooks.
-
-4. **Development & Integration**  
-   - Implement UI components, state management, and business logic in **Flutter**.  
-   - Integrate backend services, authentication, payment gateways, and third‑party SDKs.
-
-5. **Testing & QA**  
-   - Write unit, widget, and integration tests.  
-   - Perform manual testing on physical devices and emulators.  
-   - Optimize performance (memory, CPU, network usage).
-
-6. **Deployment & Monitoring**  
-   - Prepare build artifacts for **App Store** and **Google Play**.  
-   - Assist with store submission and compliance.  
-   - Set up monitoring (Crashlytics) and analytics dashboards.
-
-7. **Post‑Launch Support**  
-   - Offer **30 days** of bug fixes and minor enhancements.  
-   - Provide documentation, onboarding guides, and code handover.
-
----
-
-## 🌟 Portfolio Highlights
-
- - **Slifix Multivendor Food App**  
-  A real‑time, multi‑vendor food delivery platform with live tracking, wallet integration, and multi‑language support.
-
-- **Loshay Ride‑Sharing App**  
-  Scalable ride‑sharing solution featuring real‑time GPS navigation, in‑app chat, and dynamic pricing.
-
-- **HR360 Attendance Tracker**  
-  Enterprise attendance system with GPS & camera check‑in, offline mode, and admin dashboard.
-
-- **Pills Reminder & Medication Tracker**  
-  Senior‑friendly app with voice reminders, caregiver alerts, and refill notifications.
-
-- **Spy Game AI Card Game**  
-  Engaging card game leveraging AI for opponent logic and dynamic gameplay.
-
-- **Goods Delivery & Fleet Maintenance**  
-  Logistics app for vehicle mileage tracking, work order submissions, and historical records.
-
-- **Fintech MVP Skeleton**  
-  Stock‑trading style mock interface, buy/sell simulation, Firebase‑powered backend in 48 hours.
-
-- **Honey Keep – Beekeeping Management**  
-  Tri‑role app (Beekeeper, Lab, Admin) with batch tracking, quality reports, and weather alerts.
-
-- **Prayer Times & Quran App**  
-  Offline prayer time engine, customizable Adhan, Quran reader with audio and bookmarks.
-
-- **Restaurant Ordering System**  
-  Native Flutter app with menu customization, multi‑location support, loyalty program, and printer integration.
-
-- **Pformx (Coach Business Management)**  
-  A trainer‑heroic‑style platform for coaches to manage clients, sessions, and progress tracking.
-
-- **Image Background Remover**  
-  Advanced image processing tool to automatically detect and remove backgrounds from photos.
-
-- **Sahar Attendance App**  
-  Cross‑platform attendance tracker with GPS and camera‑based check‑ins.
-
-- **Random Quotes App**  
-  Simple, elegant app delivering daily motivational quotes with share and favorites features.
-
-- **Screen Recorder with Face Cam**  
-  In‑app screen capture with picture‑in‑picture face‑cam overlay and editing tools.
-
-- **Disposable / Temp Mail Project**  
-  Secure, temporary email generator with forwarding and attachment support.
-
-- **Haider Mart E‑Commerce**  
-  Full‑featured shopping app with product catalogs, cart, payments, and order history.
-
-- **SaraaKuch by Shah Corporation**  
-  Multi‑vendor marketplace app for seamless buying and selling of goods.
-
-- **Lover Message App**  
-  Fun messaging app with romantic templates, stickers, and scheduling for special occasions.
-
-- **COVID Tracker App**  
-  Real‑time stats, notifications, and safety guidelines to keep users informed during the pandemic.
-  
-
----
-
-## 🏆 Testimonials
-
-> “Karamat delivered our attendance app with precision and creativity. His communication was stellar, and the final product exceeded expectations.”  
-> — Osama F., HunarLink
-
-> “Working with Karamat was a pleasure—on time, on budget, and always proactive with suggestions.”  
-> — Dhruv S., Tech & IT
-
----
-
-## 📞 Let’s Build Something Amazing!
-
-I’m always excited to tackle new challenges and collaborate on innovative mobile solutions. Whether you need an MVP prototype or a full‑scale product, I’m here to help you succeed.
-
-- **Email:** karamatpkid@gmail.com  
-- **GitHub:** https://github.com/devkaramat  
-- **LinkedIn:** https://www.linkedin.com/in/karamatdev/
-
-> **Ready to get started?** Let’s discuss your project requirements and craft a plan that brings your vision to life!  
+<sub>Based in Lahore (UTC+5). English and Arabic apps. Open to remote work and relocation to the UAE, Saudi Arabia or Qatar.</sub>
